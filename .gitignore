@@ -1,0 +1,8 @@
+.DS_Store
+.agent/
+.codelens/
+.venv/
+node_modules/
+dist/
+build/
+*.log
